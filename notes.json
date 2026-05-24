@@ -1,0 +1,14 @@
+[
+  {
+    "id": "1c3e4603-79e2-42f7-b94e-1b77a14cd3dc",
+    "title": "Не пидор",
+    "code": "def print():\r\n    print(\"Не пидор\")",
+    "createdAt": "2026-05-24T21:09:13.498Z"
+  },
+  {
+    "id": "5359be37-c9ec-4cc2-b2b7-798b8ec2b44b",
+    "title": "Пидор",
+    "code": "def print():\r\n    print(\"Hello world!\")",
+    "createdAt": "2026-05-24T21:08:50.308Z"
+  }
+]

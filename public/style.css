@@ -1,0 +1,73 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    height: 100vh;
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.sidebar {
+    width: 300px;
+    background: #181818;
+    border-right: 1px solid #2a2a2a;
+    display: flex;
+    flex-direction: column;
+}
+
+.top {
+    padding: 15px;
+    display: flex;
+    gap: 10px;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+button {
+    flex: 1;
+    padding: 10px;
+    background: #252525;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #333;
+}
+
+#notesList {
+    overflow-y: auto;
+    flex: 1;
+}
+
+.note-item {
+    padding: 15px;
+    border-bottom: 1px solid #2a2a2a;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.note-item:hover {
+    background: #222;
+}
+
+.note-title {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.note-date {
+    color: #888;
+    font-size: 12px;
+}
+
+#editor {
+    flex: 1;
+}
